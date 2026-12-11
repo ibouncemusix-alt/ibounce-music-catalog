@@ -5,6 +5,7 @@ import logging
 import audius_provider
 import commons_provider
 import youtube_provider
+import artist_analytics
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from fastapi import FastAPI, HTTPException, Query
@@ -13,7 +14,17 @@ from fastapi.responses import FileResponse
 ROOT = Path(__file__).resolve().parent
 MEDIA = ROOT / "media"
 CATALOG = Path(os.environ.get("IBOUNCE_CATALOG", str(ROOT / "catalog.json")))
-app = FastAPI(title="iBOUNCE MUSIX Catalog", version="1.3")
+app = FastAPI(title="iBOUNCE MUSIX Catalog", version="1.4")
+app.include_router(artist_analytics.router)
+
+@app.middleware("http")
+async def private_artist_responses(request, call_next):
+    response = await call_next(request)
+    if request.url.path.startswith("/v1/artist/"):
+        response.headers["Cache-Control"] = "no-store"
+        response.headers["Referrer-Policy"] = "no-referrer"
+        response.headers["X-Content-Type-Options"] = "nosniff"
+    return response
 
 def read_catalog():
     records = json.loads(CATALOG.read_text(encoding="utf-8"))
