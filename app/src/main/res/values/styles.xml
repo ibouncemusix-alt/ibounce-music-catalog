@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<style name="IBouncePremiumTheme" parent="android:style/Theme.Material.NoActionBar">
+<item name="android:fontFamily">sans</item>
+<item name="android:colorAccent">#FF377C</item>
+<item name="android:windowLightStatusBar">false</item>
+<item name="android:statusBarColor">#090609</item>
+<item name="android:navigationBarColor">#090609</item>
+<item name="android:windowBackground">#090609</item>
+<item name="android:alertDialogTheme">@style/IBouncePremiumDialog</item>
+</style>
+<style name="IBouncePremiumDialog" parent="android:style/Theme.Material.Dialog.Alert">
+<item name="android:colorAccent">#FF377C</item>
+<item name="android:windowBackground">#24131D</item>
+<item name="android:textColorPrimary">#FFF5F9</item>
+<item name="android:textColorSecondary">#E0B9CA</item>
+</style>
+</resources>

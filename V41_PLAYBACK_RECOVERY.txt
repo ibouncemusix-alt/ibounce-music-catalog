@@ -1,0 +1,10 @@
+iBOUNCE MUSIX V41 - VIDEO PLAYBACK RECOVERY
+
+This build restores the Android VideoView video playback implementation from the user's V39 project after V40 VLC integration caused previously playable videos to stop.
+
+Preserved: V39 cinematic controls, local audio, playlists, notifications, and online integration.
+Removed: the experimental VLC engine introduced in V40.
+
+This is a stability rollback, not an expansion of codec support. MP4/H.264 playback is generally supported; other formats remain device and codec dependent.
+
+Open this project in Android Studio, Gradle sync, build, and test local videos. This source archive was integrity checked but not compiled or tested on a device.

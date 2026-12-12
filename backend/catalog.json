@@ -1,0 +1,71 @@
+[
+  {
+    "id": "demo-maroon-audio",
+    "title": "Maroon Pulse (Original Demo)",
+    "artist": "iBOUNCE MUSIX",
+    "kind": "audio",
+    "category": "Kali za Wana",
+    "license": "Original test media \u2022 permitted for this project",
+    "duration_ms": 16000,
+    "stream_quality": "AAC 192 kbps",
+    "stream_file": "maroon-pulse.m4a",
+    "cover_file": "maroon-pulse.png",
+    "rights_confirmed": true,
+    "stream_allowed": true,
+    "download_allowed": true,
+    "formats": [
+      {
+        "label": "MP3 \u2022 128 kbps",
+        "extension": "mp3",
+        "file": "maroon-pulse-128.mp3"
+      },
+      {
+        "label": "MP3 \u2022 320 kbps",
+        "extension": "mp3",
+        "file": "maroon-pulse-320.mp3"
+      },
+      {
+        "label": "M4A \u2022 AAC 192 kbps",
+        "extension": "m4a",
+        "file": "maroon-pulse.m4a"
+      }
+    ]
+  },
+  {
+    "id": "demo-maroon-video",
+    "title": "Maroon Pulse (Visual Demo)",
+    "artist": "iBOUNCE MUSIX",
+    "kind": "video",
+    "category": "Kali za Wana",
+    "license": "Original test media \u2022 permitted for this project",
+    "duration_ms": 16000,
+    "stream_quality": "720p",
+    "stream_file": "maroon-pulse-720.mp4",
+    "cover_file": "maroon-pulse.png",
+    "rights_confirmed": true,
+    "stream_allowed": true,
+    "download_allowed": true,
+    "formats": [
+      {
+        "label": "MP4 \u2022 360p",
+        "extension": "mp4",
+        "file": "maroon-pulse-360.mp4"
+      },
+      {
+        "label": "MP4 \u2022 720p",
+        "extension": "mp4",
+        "file": "maroon-pulse-720.mp4"
+      },
+      {
+        "label": "MP3 \u2022 128 kbps",
+        "extension": "mp3",
+        "file": "maroon-pulse-128.mp3"
+      },
+      {
+        "label": "M4A \u2022 AAC 192 kbps",
+        "extension": "m4a",
+        "file": "maroon-pulse.m4a"
+      }
+    ]
+  }
+]

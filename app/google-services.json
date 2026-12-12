@@ -1,0 +1,40 @@
+{
+  "project_info": {
+    "project_number": "726015938244",
+    "firebase_url": "https://ibounce-musix-default-rtdb.firebaseio.com",
+    "project_id": "ibounce-musix",
+    "storage_bucket": "ibounce-musix.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:726015938244:android:cefd95ac46455a6a1ac391",
+        "android_client_info": {
+          "package_name": "com.ibouncemusix.ibmplayer"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "726015938244-fuj5molo4i9rad3vqvt27422j9ve723p.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAYwfMH4DW7jbY1AF3FFolA2MuLpo1I0GE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "726015938244-fuj5molo4i9rad3vqvt27422j9ve723p.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

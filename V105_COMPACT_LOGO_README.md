@@ -1,0 +1,2 @@
+# V105 — Compact source logo
+Only the Discover source-logo allocation and adjacent margins are resized. Image width drops from 108dp to 98dp, and the side margins from 6dp to 4dp. The official wordmark is unchanged and artwork height remains approximately 20dp. The touch target remains 48dp tall. No other layout, playback, banner, grid or backend changes. Same application ID, signing key and existing backend settings. Android Studio version code 71. Java syntax checks passed; actual visual testing on phone is pending.

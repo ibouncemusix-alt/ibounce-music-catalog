@@ -1,0 +1,6 @@
+# V100 — One-tap Discover
+The V99 cinematic carousel, categories, search and grid remain intact. Hero and grid cards no longer show Play Now, Watch video or separate play-action labels. Each card displays the source thumbnail, title, channel and YouTube attribution. Tap any part of a card to open that exact official embedded video and request immediate playback. The carousel continues to rotate images only; swiping and selecting dots never auto-start media. The WebView requests autoplay only on the initial card-tap launch, keeps normal YouTube playback controls available, and does not auto-start on app resumption. Playback availability and autoplay depend on the official player and device; if blocked, use its normal play control. Local audio is paused on entry as before.
+
+Install the complete Android project using Android Studio and your existing signing key (version code 66). No new backend deployment, GitHub changes, API key, or server configuration needed. Authorized downloads and the original audio/video player are untouched.
+
+Verification: Java syntax parsing and manifest validation passed. Full APK compilation and live device playback are not available here; test tapping a hero poster, its title/channel, search result and grid card, swiping without playback, returning from a video, and background/resume behavior.

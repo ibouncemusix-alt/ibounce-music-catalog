@@ -1,0 +1,28 @@
+plugins { id 'com.android.application'; id 'com.google.gms.google-services' }
+android {
+    namespace 'com.ibouncemusix.ibmplayer'
+    compileSdk 35
+    defaultConfig {
+        applicationId 'com.ibouncemusix.ibmplayer'
+        minSdk 26
+        targetSdk 35
+        versionCode 74
+        versionName '108.0-personal-cloud'
+    }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+}
+
+// Firebase Cloud Messaging: receive announcements from trusted backend.
+dependencies { implementation platform('com.google.firebase:firebase-bom:33.7.0'); implementation 'com.google.firebase:firebase-messaging' }
+
+// Periodic, OS-managed checks for newly indexed offline audio.
+dependencies { implementation 'androidx.work:work-runtime:2.10.1' }
+
+
+// One Firebase account for the app; Google Credential Manager for secure account choice.
+dependencies {
+    implementation 'com.google.firebase:firebase-auth'
+    implementation 'androidx.credentials:credentials:1.3.0'
+    implementation 'androidx.credentials:credentials-play-services-auth:1.3.0'
+    implementation 'com.google.android.libraries.identity.googleid:googleid:1.1.1'
+}

@@ -1,0 +1,1 @@
+V36: branded local and Firebase notifications. Uses supplied glossy logo as large icon and white silhouette as status icon. Active app observes MediaStore changes; background scans remain WorkManager periodic and are NOT guaranteed immediate. Existing playlists retained. Build not verified.
