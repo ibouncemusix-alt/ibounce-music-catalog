@@ -15,6 +15,14 @@
       },
       "oauth_client": [
         {
+          "client_id": "726015938244-dk737een2b02vtq98mc2lm6adrc2s60j.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.ibouncemusix.ibmplayer",
+            "certificate_hash": "ce029f3287dbb75960e9bdca2cab22b88fc14391"
+          }
+        },
+        {
           "client_id": "726015938244-fuj5molo4i9rad3vqvt27422j9ve723p.apps.googleusercontent.com",
           "client_type": 3
         }
